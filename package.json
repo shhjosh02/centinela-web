@@ -1,0 +1,12 @@
+{
+  "name": "centinela-web",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Auditoría defensiva de superficie web, SSL, cabeceras y logs Nginx",
+  "bin": {
+    "centinela": "./bin/centinela.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
